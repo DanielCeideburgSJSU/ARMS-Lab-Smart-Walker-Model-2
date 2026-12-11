@@ -1,0 +1,8 @@
+laser_filter:
+  ros__parameters:
+    filter1:
+        name: angles
+        type: laser_filters/LaserScanAngularBoundsFilter
+        params:
+          lower_angle: -1.8
+          upper_angle: 1.8

@@ -1,0 +1,11 @@
+laser_filter:
+  ros__parameters:
+    filter1:
+      name: range
+      type: laser_filters/LaserScanRangeFilter
+      params:
+        use_message_range_limits: false
+        lower_threshold: 0.1
+        upper_threshold: 0.762
+        lower_replacement_value: -.inf
+        upper_replacement_value: .inf

@@ -1,0 +1,21 @@
+# colcon
+build/
+install/
+log/
+
+# PlatformIO
+.pio/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Recordings and logs
+*.db3
+*.bag
+*.mcap
+
+# Backups
+*.bak_*
+param_backup/

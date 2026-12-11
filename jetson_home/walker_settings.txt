@@ -1,0 +1,93 @@
+# ============================================================
+#  SMART WALKER SETTINGS  -  edit the numbers, then save.
+#  Only change the number after the = sign.
+#  Changes take effect the next time the user lifts their arms
+#  off and puts them back down (no restart needed).
+#  Weights are in POUNDS. Speeds are in meters per second.
+# ============================================================
+
+# --- GETTING ON ---
+# Weight needed on EACH armrest before the walker will move.
+# Higher = user must lean on the armrests more before it moves.
+
+# Seconds the user must hold still after resting their arms.
+
+# --- GOING FORWARD ---
+# How hard the user must lean forward before it starts rolling.
+# Higher = needs a bigger lean (less jumpy).
+lean_to_go_forward = 5.6
+
+# How quickly speed builds as they lean harder. 1.0 = normal.
+# 0.5 = gentler, 2.0 = twice as eager.
+forward_sensitivity = 1.0
+
+# Fastest forward speed.  0.15 = slow shuffle, 0.30 = slow walk.
+# (0.30 is the limit unless the run command is changed.)
+
+# --- GOING BACKWARD (pull back on the bar) ---
+# How hard the user must pull back before it reverses.
+pull_to_go_backward = 10.1
+
+# How quickly reverse speed builds. 1.0 = normal.
+backward_sensitivity = 1.0
+
+# Fastest reverse speed. Keep this slow.
+
+# --- TURNING (shift weight to one armrest) ---
+# How much extra weight on one side before it turns.
+weight_shift_to_turn = 15
+
+# How sharply it turns. 1.0 = normal.
+turn_sensitivity = 0.5
+
+# Fastest turning speed (0.3 = gentle, 0.5 = limit).
+turn_top_speed = 0.3
+
+# Allow turning while standing still? yes or no
+turn_in_place = no
+
+# --- LEAVE THESE ALONE (armrest correction from the bench tests) ---
+left_crosstalk = 0.0
+right_crosstalk = 0.0
+turn_by_twist = yes
+turn_by_weight_shift = no
+left_twist_force = 2.2
+right_twist_force = 5.6
+per_side_control = yes
+wheel_track = 0.66
+
+# Ignore push on an arm the user is leaning their weight onto (lb). 0 = off.
+weight_shift_guard = 7
+
+# Smooth motion
+
+# Both handles: drive both wheels together when the other handle pushes at least this fraction of its threshold (0 = off)
+both_handles_fraction = 0.2
+# How much steering is kept when both handles push (0 = perfectly straight, 1 = full per-side)
+
+# When only one handle drives, the other wheel follows at this fraction (0 = stays still / pivot)
+single_side_follow = 0.35
+
+# Opposite wheel directions (spin in place) only when both handles push/pull this many times their threshold (0 = off)
+spin_strength = 2.0
+
+obstacle_stop_distance = 0.15
+obstacle_slow_distance = 0.60
+backward_top_speed = 0.20
+weight_to_start = 0.2
+ready_steadiness = 10
+ready_lean_limit = 40
+hold_still_seconds = 0.3
+stopping_decel = 0.2
+both_handles_turn = 0.15
+reverse_pause = 0.05
+forward_top_speed = 0.20
+obstacle_guard = yes
+left_push_to_move = 0.6
+right_push_to_move = 0.6
+left_sensitivity = 65
+right_sensitivity = 65
+left_pull_to_reverse = 3.5
+right_pull_to_reverse = 3.5
+speed_up_rate = 0.4
+creep_guard_seconds = 4

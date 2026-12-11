@@ -1,0 +1,2 @@
+#!/bin/bash
+for kv in "left_push_to_move = 0.3" "right_push_to_move = 0.3" "left_sensitivity = 120" "right_sensitivity = 120" "left_pull_to_reverse = 1.0" "right_pull_to_reverse = 1.0" "speed_up_rate = 0.4" "creep_guard_seconds = 6" "forward_top_speed = 0.20"; do k=${kv%% =*}; sed -i "/^$k *=/d" ~/walker_settings.txt; echo "$kv" >> ~/walker_settings.txt; done; echo "EXTRA LIGHT preset set - applies at the next arms-off."
